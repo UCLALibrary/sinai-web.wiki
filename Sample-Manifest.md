@@ -1,55 +1,55 @@
 ```
 {
-    "@context": "http://iiif.io/api/presentation/2/context.json",
-    "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/manifest",
-    "@type": "sc:Manifest",
-    "label": "CPA NF Fragment 16",
-    "logo": "https://sinai-images.library.ucla.edu/images/logos/iiif_logo.png",
-    "metadata": [
-        {
-            "label": "Title",
-            "value": "CPA NF Fragment 16"
-        },
-        {
-            "label": "Overtext Language",
-            "value": "Christian Palestinian Aramaic"
-        },
-        {
-            "label": "Overtext Content",
-            "value": "Gospel of Luke 18"
-        },
-        {
-            "label": "Undertext Language(s)",
-            "value": "Christian Palestinian Aramaic, Georgian"
-        },
-        {
-            "label": "Date",
-            "value": "7th c. CE"
-        },
-        {
-            "label": "Extent",
-            "value": "2ff"
-        },
-        {
-            "label": "Form",
-            "value": "Folia"
-        }
-    ],
-    "sequences": [
-        {
-            "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/sequence/sequence-0",
-            "@type": "sc:Sequence",
-            "canvases": [
-                {
-                    "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/canvas/canvas-1",
-                    "@type": "sc:Canvas",
-                    "height": 6132,
-                    "images": [
-                        {
-                            "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/imageanno/imageanno-1",
-                            "@type": "oa:Annotation",
-                            "motivation": "sc:painting",
-                            "on": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/canvas/canvas-1",
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/manifest",
+  "@type": "sc:Manifest",
+  "label": "CPA NF Fragment 16",
+  "logo": "https://sinai-images.library.ucla.edu/images/logos/iiif_logo.png",
+  "metadata": [
+  {
+    "label": "Title",
+    "value": "CPA NF Fragment 16"
+  },
+  {
+    "label": "Overtext Language",
+    "value": "Christian Palestinian Aramaic"
+  },
+  {
+    "label": "Overtext Content",
+    "value": "Gospel of Luke 18"
+  },
+  {
+    "label": "Undertext Language(s)",
+    "value": "Christian Palestinian Aramaic, Georgian"
+  },
+  {
+    "label": "Date",
+    "value": "7th c. CE"
+  },
+  {
+    "label": "Extent",
+    "value": "2ff"
+  },
+  {
+    "label": "Form",
+    "value": "Folia"
+  }
+  ],
+  "sequences": [
+  {
+    "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/sequence/sequence-0",
+    "@type": "sc:Sequence",
+    "canvases": [
+      {
+      "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/canvas/canvas-1",
+      "@type": "sc:Canvas",
+      "height": 6132,
+      "images": [
+      {
+        "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/imageanno/imageanno-1",
+        "@type": "oa:Annotation",
+        "motivation": "sc:painting",
+        "on": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/canvas/canvas-1",
                             "resource": {
                                 "@type": "oa:Choice",
                                 "default": {
