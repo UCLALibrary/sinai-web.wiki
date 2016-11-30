@@ -1,3 +1,4 @@
+```
 {
     "@context": "http://iiif.io/api/presentation/2/context.json",
     "@id": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz18c9x9s/manifest",
@@ -883,3 +884,4 @@
     ],
     "thumbnail": "https://sinai-images.library.ucla.edu/iiif/ark:%2F21198%2Fz1b858fs/1022,0,6132,6132/150,150/0/default.jpg"
 }
+```
